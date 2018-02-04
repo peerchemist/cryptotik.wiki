@@ -1,3 +1,6 @@
 ## get_deposit_address()
 
-{'address': 'M9gEKyoXLywuVaqtjEVaGzKXcsZVq8YaWT'}
+type: dict
+dict['address'] = address
+
+`{'address': 'M9gEKyoXLywuVaqtjEVaGzKXcsZVq8YaWT'}`
