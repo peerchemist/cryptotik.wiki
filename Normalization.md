@@ -12,5 +12,14 @@
 
 '['bcheur', 'bchusd', 'bchxbt']'
 
+## get_market_ticker()
+
+> type: dict
+
+> {'ask': Decimal, 'bid': Decimal, 'last': Decimal}
+
+## get_market_spread()
+
+> type: Decimal
 
 
