@@ -18,6 +18,18 @@
 
 > `{'ask': Decimal, 'bid': Decimal, 'last': Decimal}`
 
+## cancel_order()
+
+> type bool
+
+`True`
+
+## cancel_all_orders()
+
+> type bool
+
+`True`
+
 ## get_market_spread()
 
 > type: Decimal
