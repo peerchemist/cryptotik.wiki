@@ -16,6 +16,8 @@
 
 > type: dict
 
+_dict keys: 'ask', 'bit', 'last'_
+
 > `{'ask': Decimal, 'bid': Decimal, 'last': Decimal}`
 
 ## cancel_order()
@@ -35,3 +37,62 @@
 > type: Decimal
 
 
+## buy_limit()
+
+> type bool
+
+`True`
+
+## sell_limit()
+
+> type bool
+
+`True`
+
+## withdraw()
+
+> type bool
+
+`True`
+
+## get_balances() 
+
+> type list
+
+## get_deposit_history()
+
+> type list
+
+## get_market_depth()
+
+> type dict
+
+_dict keys: 'bids', 'asks'_
+
+`{'bids': Decimal('315.3114365700000043708783879'), 'asks': Decimal('896.0000205000000229119128109')}`
+
+## get_market_orders()
+
+> type dict
+
+_dict keys: 'bids', 'asks'_
+
+## get_market_trade_history()
+
+> type list
+
+## get_market_volume()
+
+> type float
+
+## get_open_orders()
+
+> type list
+
+## get_order()
+
+> type dict
+
+## get_withdraw_history()
+
+> type list
