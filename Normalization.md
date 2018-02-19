@@ -81,6 +81,34 @@ _dict keys: 'bids', 'asks'_
 
 > type list
 
+Each trade in the list should be normalized to:
+
+> type dict
+
+With fields:
+
+```
+dict = {
+         'timestamp': datetime.datetime,
+         'is_sale': bool,
+         'rate': Decimal,
+         'amount': Decimal,
+         'trade_id': any
+```
+
+Example for Bittrex:
+```
+data = Bittrex().get_trade_history('btc-etc')[0]
+ 
+{
+    'timestamp': normalize_time(data['TimeStamp']), # datetime object
+    'is_sale': normalize_sale(data['OrderType']), # bool
+    'rate': Decimal(data['Price']), #  Decimal
+    'amount': Decimal(data['Quantity']), # Decimal
+    'trade_id': data['Id']  # any
+}
+```
+
 ## get_market_volume()
 
 > type float
