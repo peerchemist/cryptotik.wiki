@@ -94,6 +94,7 @@ dict = {
          'rate': Decimal,
          'amount': Decimal,
          'trade_id': any
+}
 ```
 
 Example for Bittrex:
@@ -121,7 +122,17 @@ data = Bittrex().get_trade_history('btc-etc')[0]
 
 > type dict
 
-_dict keys:  "order_id", "timestamp", "type" (buy/sell), "pair", "price", "amount"_
+```
+dict = {
+         'order_id': any,
+         'timestamp': datetime.datetime,
+         'pair': string,
+         'type': buy/sell,
+         'rate': Decimal,
+         'amount': Decimal,
+         'trade_id': any
+}
+```
 
 ## get_withdraw_history()
 
