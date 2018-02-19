@@ -121,6 +121,8 @@ data = Bittrex().get_trade_history('btc-etc')[0]
 
 > type dict
 
+_dict keys:  "order_id", "timestamp", "type" (buy/sell), "pair", "price", "amount"_
+
 ## get_withdraw_history()
 
 > type list
